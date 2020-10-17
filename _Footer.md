@@ -1,2 +1,2 @@
 Hi there:
-![](https://forum.rocketbeans.tv/t/der-bilder-contest/1126/2399)
+![https://www.google.com/url?sa=i&url=https%3A%2F%2Fforum.rocketbeans.tv%2Ft%2Fder-bilder-contest%2F1126%2F2394&psig=AOvVaw0O0rzkD357N0hxpDd_V7Wr&ust=1603014339666000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICqsfSru-wCFQAAAAAdAAAAABAD](https://www.google.com/url?sa=i&url=https%3A%2F%2Fforum.rocketbeans.tv%2Ft%2Fder-bilder-contest%2F1126%2F2394&psig=AOvVaw0O0rzkD357N0hxpDd_V7Wr&ust=1603014339666000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICqsfSru-wCFQAAAAAdAAAAABAD)

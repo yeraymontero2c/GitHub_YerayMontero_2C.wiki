@@ -17,7 +17,7 @@
 -------------------------
 <dl>
   <dt>Copyright</dt>
-  <dt>Logo con derechos de autor, no lo he cogido de internet que va</dt>
+  _Logo con derechos de autor, no lo he cogido de internet que va_
 
 -------------------------
 ##### _Creado por:_ **~~El Rey de España~~** _Yeray Montero_

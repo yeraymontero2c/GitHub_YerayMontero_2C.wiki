@@ -7,4 +7,10 @@
 #### Logo:
 ![alt text](https://github.com/yeraymontero2c/GitHub_YerayMontero_2C/blob/master/Wikisource/png.png)
 -------------------------
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+-------------------------
 ##### Creado por: ~~El Rey de España~~ **Yeray Montero**

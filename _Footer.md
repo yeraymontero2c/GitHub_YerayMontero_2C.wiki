@@ -16,6 +16,6 @@
 ![alt text](https://github.com/yeraymontero2c/GitHub_YerayMontero_2C/blob/master/Wikisource/png.png)
 -------------------------
 <dt>Copyright</dt>
-<dd>_Logo queda bajo derechos de autor, no lo he cogido de internet que va..._.</dd>
+ <dd>Logo queda bajo derechos de autor, no lo he cogido de internet que va...</dd>
 -------------------------
 ##### _Creado por:_ **~~El Rey de España~~** _Yeray Montero_

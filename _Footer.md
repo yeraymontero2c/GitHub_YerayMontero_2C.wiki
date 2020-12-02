@@ -22,7 +22,7 @@
 -------------------------
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
 " target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-alt="Click Video Aquí (no viruses)" width="240" height="180" border="10" /></a>
+alt="Click Video Aquí (no viruses)"
 
 -------------------------
 ##### _Creado por:_ **~~El Rey de España~~** _Yeray Montero_

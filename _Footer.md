@@ -7,10 +7,12 @@
 #### Logo:
 ![alt text](https://github.com/yeraymontero2c/GitHub_YerayMontero_2C/blob/master/Wikisource/png.png)
 -------------------------
-| This          | Is            | Nice  |
+| Comprar       | Es            | Guay  |
 | ------------- |:-------------:| -----:|
-| Buy Bread     | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Pan           | Mercadona     |    2e |
+| Jamon         | Mercadona     |   65e |
+| Fanta         | Mercadona     |    2e |
+| Agua          | Mercadona     |    2e |
+| Papel de vater| Mercadona     |    3e |
 -------------------------
 ##### Creado por: ~~El Rey de España~~ **Yeray Montero**

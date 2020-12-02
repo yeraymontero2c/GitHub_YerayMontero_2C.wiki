@@ -7,7 +7,7 @@
 #### Logo:
 ![alt text](https://github.com/yeraymontero2c/GitHub_YerayMontero_2C/blob/master/Wikisource/png.png)
 -------------------------
-| Tables        | Are           | Cool  |
+| This       | Is           | Nice  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |

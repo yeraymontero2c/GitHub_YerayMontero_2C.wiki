@@ -18,8 +18,5 @@
 <dl>
   <dt>Copyright</dt>
   <dd>Logo con derechos de autor, no lo he cogido de internet que va...</dd>
-
--------------------------
-[![Click Video Aqui (no viruses)](https://www.youtube.com/watch?v=3aUa_xVjf-w&ab_channel=IAmLucky%E2%84%A2)
 -------------------------
 ##### _Creado por:_ **~~El Rey de España~~** _Yeray Montero_

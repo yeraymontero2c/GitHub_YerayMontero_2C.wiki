@@ -20,6 +20,6 @@
   <dd>Logo con derechos de autor, no lo he cogido de internet que va...</dd>
 
 -------------------------
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![Click Video Aqui (no viruses)](https://www.youtube.com/watch?v=3aUa_xVjf-w&ab_channel=IAmLucky%E2%84%A2)
 -------------------------
 ##### _Creado por:_ **~~El Rey de España~~** _Yeray Montero_

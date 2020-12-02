@@ -1,3 +1,3 @@
 #### Bienvenido a la Wiki!
 --------------------------
-###### Creado por: Yeray Montero
+###### Creado por: ~~El Rey de España~~ **Yeray Montero**

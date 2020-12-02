@@ -15,4 +15,4 @@
 #### Logo:
 ![alt text](https://github.com/yeraymontero2c/GitHub_YerayMontero_2C/blob/master/Wikisource/png.png)
 -------------------------
-##### _Creado por: **~~El Rey de España~~** Yeray Montero_
+##### _Creado por:_ **~~El Rey de España~~** _Yeray Montero_
